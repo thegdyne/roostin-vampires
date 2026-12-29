@@ -1,4 +1,4 @@
-==> test-host f332f12, 29 Dec 10:50
+==> test-host f332f12, 29 Dec 11:42
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
 -- Configuring juceaide
@@ -25,7 +25,7 @@ PROVED  Every plugin: controls thrown about at once
           10.0 s in: the sound broke (not a number)
 MISSED  Every plugin: a project saved and opened again
 PROVED  Every plugin: a project loaded while it is playing
-          not the same loaded while it plays as opened: Hold (Off opened, On loaded)
+          not the same loaded while it plays as opened: FSU (Off opened, On loaded)
 PROVED  expect no clicks: quiet when there is nothing
 PROVED  expect no clicks: hears one 28 dB under the tone
           14 jump(s) in the tone: -24 dB at bar 1 beat 4 (1.480 s), -24 dB at bar 2 beat 4 (3.330 s), -24 dB at bar 4 beat 1 (5.920 s), -24 dB at bar 3 beat 1 (4.070 s), -24 dB at bar 1 beat 3 (1.110 s), -24 dB at bar 3 beat 2 (4.440 s)
@@ -35,7 +35,7 @@ PROVED  expect nothing between beats: hears one 28 dB under the tone
           sound between beats, up to -13 dB of them, at bar 3 beat 1 (4.122 s)
 NOT ALL PROVED
 ==> Playing Bad Channel as installed
-Bad Channel 0.1.1, AudioUnit, 29 Dec 2026 10:50:36am
+Bad Channel 0.1.1, AudioUnit, 29 Dec 2026 11:42:35am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -55,7 +55,7 @@ PASS  Every plugin: a project loaded while it is playing
 
 7 passed, 0 failed
 ==> Playing ForeHead Looper as installed
-ForeHead Looper 1.2.1, AudioUnit, 29 Dec 2026 10:50:44am
+ForeHead Looper 1.2.1, AudioUnit, 29 Dec 2026 11:42:42am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -75,7 +75,7 @@ PASS  Every plugin: a project loaded while it is playing
 
 7 passed, 0 failed
 ==> Playing Hold Music as installed
-Hold Music 0.1.1, AudioUnit, 29 Dec 2026 10:50:53am
+Hold Music 0.1.1, AudioUnit, 29 Dec 2026 11:42:50am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -95,7 +95,7 @@ PASS  Every plugin: a project loaded while it is playing
 
 7 passed, 0 failed
 ==> Playing MelodyMKR as installed
-MelodyMKR 0.1.0, AudioUnit, 29 Dec 2026 10:51:07am
+MelodyMKR 0.1.0, AudioUnit, 29 Dec 2026 11:43:02am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -115,7 +115,7 @@ PASS  Every plugin: a project loaded while it is playing
 
 7 passed, 0 failed
 ==> Playing Sine of Our Times as installed
-Sine of Our Times 0.2.0, AudioUnit, 29 Dec 2026 10:51:15am
+Sine of Our Times 0.2.0, AudioUnit, 29 Dec 2026 11:43:09am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -135,7 +135,7 @@ PASS  Every plugin: a project loaded while it is playing
 
 7 passed, 0 failed
 ==> Playing Sloth No More as installed
-Sloth No More 0.1.1, AudioUnit, 29 Dec 2026 10:51:26am
+Sloth No More 0.1.1, AudioUnit, 29 Dec 2026 11:43:20am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -155,7 +155,7 @@ PASS  Every plugin: a project loaded while it is playing
 
 7 passed, 0 failed
 ==> Playing Spectral Five as installed
-Spectral Five 0.2.1, AudioUnit, 29 Dec 2026 10:51:33am
+Spectral Five 0.2.1, AudioUnit, 29 Dec 2026 11:43:27am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
