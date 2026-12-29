@@ -1,4 +1,4 @@
-==> roostin-vampires a007959, 29 Dec 11:32
+==> roostin-vampires a007959, 29 Dec 15:08
 HEAD is now at a007959 HOLD is now FSU, on the panel, in the host and for MIDI [skip ci]
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
@@ -35,29 +35,29 @@ HEAD is now at a007959 HOLD is now FSU, on the panel, in the host and for MIDI [
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.7s)
--- Generating done (0.2s)
+-- Configuring done (1.5s)
+-- Generating done (0.1s)
 -- Build files have been written to: ~/src/roostin-vampires-auto/Builds/local
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Unit tests
-Randomness seeded to: 3549520730
-LOAD Heat, Tape            1.52% of a core
-LOAD Heat, Tube            2.31% of a core
-LOAD Heat, Crunch          1.11% of a core
-LOAD Heat, Fuzz            1.13% of a core
-LOAD Fold                  1.17% of a core
-LOAD Crush                 0.08% of a core
-LOAD Tape Echo             1.38% of a core
-LOAD Tape Echo, Spring     5.54% of a core
-LOAD Filter                1.97% of a core
-LOAD Dual Filter           5.01% of a core
-LOAD Isolator              0.12% of a core
+Randomness seeded to: 1372670513
+LOAD Heat, Tape            1.44% of a core
+LOAD Heat, Tube            2.23% of a core
+LOAD Heat, Crunch          1.03% of a core
+LOAD Heat, Fuzz            1.06% of a core
+LOAD Fold                  1.08% of a core
+LOAD Crush                 0.07% of a core
+LOAD Tape Echo             1.30% of a core
+LOAD Tape Echo, Spring     5.24% of a core
+LOAD Filter                1.83% of a core
+LOAD Dual Filter           4.69% of a core
+LOAD Isolator              0.11% of a core
 LOAD Compressor            0.09% of a core
 LOAD Limiter               0.10% of a core
-LOAD Chorus, 4 voices      0.93% of a core
-LOAD Flanger, Tape         0.50% of a core
-LOAD Flanger, Jet          0.71% of a core
+LOAD Chorus, 4 voices      0.91% of a core
+LOAD Flanger, Tape         0.48% of a core
+LOAD Flanger, Jet          0.68% of a core
 LOAD Matrix Mixer          0.09% of a core
 Hiss     0.08% of a core
 Velvet   0.06% of a core
@@ -69,7 +69,7 @@ bars              4 0.5% of a core, 0.5% when it has died away
 strings           1 0.5% of a core, 0.5% when it has died away
 strings           4 0.6% of a core, 0.6% when it has died away
 string            1 0.2% of a core, 0.2% when it has died away
-string            4 0.7% of a core, 0.6% when it has died away
+string            4 0.6% of a core, 0.6% when it has died away
 fm                1 0.1% of a core, 0.1% when it has died away
 fm                4 0.4% of a core, 0.4% when it has died away
 chords            1 0.5% of a core, 0.5% when it has died away
@@ -80,12 +80,11 @@ string in a room  4 0.7% of a core, 0.7% when it has died away
 All tests passed (18968832 assertions in 338 test cases)
 
 Filters: [.write-controls-doc] [.write-controls-doc]
-Randomness seeded to: 2076924917
+Randomness seeded to: 1492077255
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
 ==> docs/CONTROLS.md is up to date
-==> Logic is open: waiting for it to be quit before installing
 ==> Building and installing the plugin
 ==> Building a007959 HOLD is now FSU, on the panel, in the host and for MIDI [skip ci]
 -- Version: 0.1.0
@@ -109,51 +108,15 @@ All tests passed (2 assertions in 1 test case)
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.6s)
--- Generating done (0.2s)
+-- Configuring done (1.5s)
+-- Generating done (0.1s)
 -- Build files have been written to: ~/src/roostin-vampires-auto/Builds/local
 [0/2] Re-checking globbed directories...
-[1/7] Building VST3 manifest helper for Pamplejuce
--- Configuring done (0.1s)
+[1/2] Building VST3 manifest helper for Pamplejuce
+-- Configuring done (0.0s)
 -- Generating done (0.0s)
 -- Build files have been written to: ~/src/roostin-vampires-auto/Builds/local/vst3_helpers/Pamplejuce
 ninja: no work to do.
-[2/7] Building CXX object CMakeFiles/Pamplejuce.dir/source/PluginEditor.cpp.o
-[3/7] Building CXX object CMakeFiles/Pamplejuce.dir/source/PluginProcessor.cpp.o
-[4/7] Linking CXX static library "Pamplejuce_artefacts/Release/libRoostin Vampires_SharedCode.a"
-[5/7] Linking CXX CFBundle shared module "Pamplejuce_artefacts/Release/AU/Roostin Vampires.component/Contents/MacOS/Roostin Vampires"
-~/src/roostin-vampires-auto/Builds/local/Pamplejuce_artefacts/Release/AU/Roostin Vampires.component: code has no resources but signature indicates they must be present
--- Replacing invalid signature with ad-hoc signature
-~/src/roostin-vampires-auto/Builds/local/Pamplejuce_artefacts/Release/AU/Roostin Vampires.component: replacing existing signature
--- Destination ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component exists, overwriting
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/_CodeSignature
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/_CodeSignature/CodeResources
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/MacOS
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/MacOS/Roostin Vampires
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/Resources
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/Resources/AppIcon.icns
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/Info.plist
--- Installing: ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component/Contents/PkgInfo
-[6/7] Linking CXX CFBundle shared module "Pamplejuce_artefacts/Release/VST3/Roostin Vampires.vst3/Contents/MacOS/Roostin Vampires"
-~/src/roostin-vampires-auto/Builds/local/Pamplejuce_artefacts/Release/VST3/Roostin Vampires.vst3: code has no resources but signature indicates they must be present
--- Replacing invalid signature with ad-hoc signature
-~/src/roostin-vampires-auto/Builds/local/Pamplejuce_artefacts/Release/VST3/Roostin Vampires.vst3: replacing existing signature
-removing moduleinfo.json
-creating ~/src/roostin-vampires-auto/Builds/local/Pamplejuce_artefacts/Release/VST3/Roostin Vampires.vst3/Contents/Resources/moduleinfo.json
--- Destination ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3 exists, overwriting
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/_CodeSignature
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/_CodeSignature/CodeResources
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/MacOS
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/MacOS/Roostin Vampires
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/Resources
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/Resources/AppIcon.icns
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/Resources/moduleinfo.json
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/Info.plist
--- Installing: ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3/Contents/PkgInfo
 ==> Installed ~/Library/Audio/Plug-Ins/Components/Roostin Vampires.component
 ==> Installed ~/Library/Audio/Plug-Ins/VST3/Roostin Vampires.vst3
 ==> Running auval aumf RsVp Rmlb (try 1)
@@ -163,7 +126,7 @@ creating ~/src/roostin-vampires-auto/Builds/local/Pamplejuce_artefacts/Release/V
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Playing Roostin Vampires, installed 29 Dec 11:35, 1 script(s) of its own
-Roostin Vampires 0.1.0, AudioUnit, 29 Dec 2026 11:35:42am
+Roostin Vampires 0.1.0, AudioUnit, 29 Dec 2026 3:10:10pm
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
