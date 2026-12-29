@@ -1,4 +1,4 @@
-==> melodymkr 8d95558, 29 Dec 10:46
+==> melodymkr 8d95558, 29 Dec 11:38
 HEAD is now at 8d95558 CC 21 to 28 are the panel's eight knobs, Time among them [skip ci]
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
@@ -41,12 +41,12 @@ HEAD is now at 8d95558 CC 21 to 28 are the panel's eight knobs, Time among them 
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Unit tests
-Randomness seeded to: 1776794473
+Randomness seeded to: 3630139550
 ===============================================================================
 All tests passed (18624727 assertions in 188 test cases)
 
 Filters: [.write-controls-doc] [.write-controls-doc]
-Randomness seeded to: 2713574221
+Randomness seeded to: 4262585210
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -129,7 +129,7 @@ How the signal path works: [ARCHITECTURE.md](ARCHITECTURE.md). Default MIDI CCs:
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.6s)
+-- Configuring done (1.7s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/melodymkr-auto/Builds/local
 [0/2] Re-checking globbed directories...
@@ -147,7 +147,7 @@ ninja: no work to do.
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Playing MelodyMKR, installed 25 Dec 22:37, 1 script(s) of its own
-MelodyMKR 0.1.0, AudioUnit, 29 Dec 2026 10:47:33am
+MelodyMKR 0.1.0, AudioUnit, 29 Dec 2026 11:39:33am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
