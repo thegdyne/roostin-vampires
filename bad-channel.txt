@@ -1,4 +1,4 @@
-==> bad-channel 2d3f8dd, 29 Dec 10:43
+==> bad-channel 2d3f8dd, 29 Dec 11:35
 HEAD is now at 2d3f8dd 0.1.1: the screen and the capacitors take turns on Linux [package]
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
@@ -35,18 +35,18 @@ HEAD is now at 2d3f8dd 0.1.1: the screen and the capacitors take turns on Linux 
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.8s)
+-- Configuring done (1.7s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/bad-channel-auto/Builds/local
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Unit tests
-Randomness seeded to: 1651394724
+Randomness seeded to: 1666564597
 ===============================================================================
 All tests passed (145039 assertions in 98 test cases)
 
 Filters: [.write-controls-doc] [.write-controls-doc]
-Randomness seeded to: 2777649600
+Randomness seeded to: 2067533360
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -74,7 +74,7 @@ All tests passed (2 assertions in 1 test case)
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.6s)
+-- Configuring done (1.7s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/bad-channel-auto/Builds/local
 [0/2] Re-checking globbed directories...
@@ -92,7 +92,7 @@ ninja: no work to do.
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Playing Bad Channel, installed 24 Dec 20:34, 1 script(s) of its own
-Bad Channel 0.1.1, AudioUnit, 29 Dec 2026 10:44:09am
+Bad Channel 0.1.1, AudioUnit, 29 Dec 2026 11:36:06am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -147,5 +147,5 @@ ninja: no work to do.
 Builds/package/zip/AU/Bad Channel.component: replacing existing signature
 Builds/package/zip/VST3/Bad Channel.vst3: replacing existing signature
 Builds/package/zip/Standalone/Bad Channel.app: replacing existing signature
-PACKAGED: ~/Desktop/Bad Channel-0.1.1-macOS.zip,  97M, 398f4cd36d6f7275d3eed6722da640895eb92be43cb014cde82cee34aab439c3
+PACKAGED: ~/Desktop/Bad Channel-0.1.1-macOS.zip,  97M, d530acc6fc45c3173b444af4afbba73ef7c685fdfdab4eaf6c2e6050cc3f524b
 ==> ALL PASSED: 2d3f8dd 0.1.1: the screen and the capacitors take turns on Linux [package]
