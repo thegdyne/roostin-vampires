@@ -1,4 +1,4 @@
-==> sine-of-our-times 5ed1e7f, 29 Dec 10:47
+==> sine-of-our-times 5ed1e7f, 29 Dec 11:39
 HEAD is now at 5ed1e7f Sine of Our Times 0.2.0: smoother on Linux [package]
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
@@ -35,18 +35,18 @@ HEAD is now at 5ed1e7f Sine of Our Times 0.2.0: smoother on Linux [package]
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.7s)
+-- Configuring done (1.8s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/sine-of-our-times-auto/Builds/local
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Unit tests
-Randomness seeded to: 3219874913
+Randomness seeded to: 461559082
 ===============================================================================
 All tests passed (203869 assertions in 182 test cases)
 
 Filters: [.write-controls-doc] [.write-controls-doc]
-Randomness seeded to: 4060748040
+Randomness seeded to: 1651868151
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -74,7 +74,7 @@ All tests passed (2 assertions in 1 test case)
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.7s)
+-- Configuring done (1.6s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/sine-of-our-times-auto/Builds/local
 [0/2] Re-checking globbed directories...
@@ -92,7 +92,7 @@ ninja: no work to do.
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Playing Sine of Our Times, installed 27 Dec 10:11, 1 script(s) of its own
-Sine of Our Times 0.2.0, AudioUnit, 29 Dec 2026 10:48:14am
+Sine of Our Times 0.2.0, AudioUnit, 29 Dec 2026 11:40:16am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -153,5 +153,5 @@ ninja: no work to do.
 Builds/package/zip/AU/Sine of Our Times.component: replacing existing signature
 Builds/package/zip/VST3/Sine of Our Times.vst3: replacing existing signature
 Builds/package/zip/Standalone/Sine of Our Times.app: replacing existing signature
-PACKAGED: ~/Desktop/Sine of Our Times-0.2.0-macOS.zip, 241M, c79c6f3eddf3f9f62b38948359dec84a909a7e303ae9169519d449ff95e0df3a
+PACKAGED: ~/Desktop/Sine of Our Times-0.2.0-macOS.zip, 241M, 5f3ed976314b248094fe2c364fbe7e602528a46fd74c1dc39e8b88ba4b91983f
 ==> ALL PASSED: 5ed1e7f Sine of Our Times 0.2.0: smoother on Linux [package]
