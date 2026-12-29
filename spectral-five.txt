@@ -1,4 +1,4 @@
-==> spectral-five dea66eb, 29 Dec 11:41
+==> spectral-five dea66eb, 29 Dec 15:16
 HEAD is now at dea66eb 0.2.1: its version everywhere a release has it, and the Mac zip's script [package]
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
@@ -35,18 +35,18 @@ HEAD is now at dea66eb 0.2.1: its version everywhere a release has it, and the M
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.7s)
+-- Configuring done (1.6s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/spectral-five-auto/Builds/local
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Unit tests
-Randomness seeded to: 3851577260
+Randomness seeded to: 3495733448
 ===============================================================================
 All tests passed (139925 assertions in 120 test cases)
 
 Filters: [.write-controls-doc] [.write-controls-doc]
-Randomness seeded to: 1507866292
+Randomness seeded to: 698999043
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -74,8 +74,8 @@ All tests passed (2 assertions in 1 test case)
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.7s)
--- Generating done (0.2s)
+-- Configuring done (1.5s)
+-- Generating done (0.1s)
 -- Build files have been written to: ~/src/spectral-five-auto/Builds/local
 [0/2] Re-checking globbed directories...
 [1/2] Building VST3 manifest helper for Pamplejuce
@@ -92,7 +92,7 @@ ninja: no work to do.
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Playing Spectral Five, installed 24 Dec 18:46, 1 script(s) of its own
-Spectral Five 0.2.1, AudioUnit, 29 Dec 2026 11:42:11am
+Spectral Five 0.2.1, AudioUnit, 29 Dec 2026 3:16:24pm
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -135,7 +135,7 @@ PASS  Every plugin: a project loaded while it is playing
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
 -- INTEL IPP FOUND at ~/src/spectral-five-auto/Builds/package/_deps/ipp_include-src
--- Configuring done (1.8s)
+-- Configuring done (1.6s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/spectral-five-auto/Builds/package
 [0/2] Re-checking globbed directories...
@@ -147,5 +147,5 @@ ninja: no work to do.
 Builds/package/zip/AU/Spectral Five.component: replacing existing signature
 Builds/package/zip/VST3/Spectral Five.vst3: replacing existing signature
 Builds/package/zip/Standalone/Spectral Five.app: replacing existing signature
-PACKAGED: ~/Desktop/Spectral Five-0.2.1-macOS.zip, 145M, a55a150e7dac5dfcc12b8b3cc8b92dd1f3b5430613bcbc0d440d4d0b7f35a10d
+PACKAGED: ~/Desktop/Spectral Five-0.2.1-macOS.zip, 145M, 92815daeed1d7ee84f008cba04f7a23d72a643be306efb9134fe85dfd9d3aba6
 ==> ALL PASSED: dea66eb 0.2.1: its version everywhere a release has it, and the Mac zip's script [package]
