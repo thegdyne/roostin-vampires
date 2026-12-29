@@ -1,4 +1,4 @@
-==> hold-music 8c56cf2, 29 Dec 10:44
+==> hold-music 8c56cf2, 29 Dec 11:36
 HEAD is now at 8c56cf2 0.1.1: its version everywhere a release has it, and the Mac zip's script [package]
 ==> Building the test host
 HEAD is now at f332f12 Spring page: the blind test starts with a quiet tank [skip ci]
@@ -41,12 +41,12 @@ HEAD is now at 8c56cf2 0.1.1: its version everywhere a release has it, and the M
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Unit tests
-Randomness seeded to: 1556088434
+Randomness seeded to: 2951862065
 ===============================================================================
 All tests passed (234203 assertions in 189 test cases)
 
 Filters: [.write-controls-doc] [.write-controls-doc]
-Randomness seeded to: 273444421
+Randomness seeded to: 1625778990
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -74,7 +74,7 @@ All tests passed (2 assertions in 1 test case)
 -- Setting "Always split block" to OFF
 -- Setting "Use JUCE parameter ranges" to OFF
 -- Copy After Build
--- Configuring done (1.7s)
+-- Configuring done (1.9s)
 -- Generating done (0.2s)
 -- Build files have been written to: ~/src/hold-music-auto/Builds/local
 [0/2] Re-checking globbed directories...
@@ -92,7 +92,7 @@ ninja: no work to do.
 [0/2] Re-checking globbed directories...
 ninja: no work to do.
 ==> Playing Hold Music, installed 24 Dec 18:32, 4 script(s) of its own
-Hold Music 0.1.1, AudioUnit, 29 Dec 2026 10:45:48am
+Hold Music 0.1.1, AudioUnit, 29 Dec 2026 11:37:47am
       Every plugin: opens, and drums come through
 PASS  Every plugin: opens, and drums come through
       Every plugin: any sample rate and block size
@@ -205,5 +205,5 @@ ninja: no work to do.
 Builds/package/zip/AU/Hold Music.component: replacing existing signature
 Builds/package/zip/VST3/Hold Music.vst3: replacing existing signature
 Builds/package/zip/Standalone/Hold Music.app: replacing existing signature
-PACKAGED: ~/Desktop/Hold Music-0.1.1-macOS.zip, 129M, a70391307d2d533ca5c96a7a92741df38ccc7ea4213650b1a18c120b75a81449
+PACKAGED: ~/Desktop/Hold Music-0.1.1-macOS.zip, 128M, ac8d9800b6d13320ed434ba5b678536168c255701d644549d2c7fa2298bd26a2
 ==> ALL PASSED: 8c56cf2 0.1.1: its version everywhere a release has it, and the Mac zip's script [package]
