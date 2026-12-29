@@ -1,5 +1,5 @@
 # Roostin' Vampires' own play tests (docs/PLAYTESTS.md).
-not saved Hold
+not saved FSU
 
 test Blend at the bottom leaves the sound alone
 input tone
@@ -43,9 +43,9 @@ listen 20 seconds
 expect sound
 expect peak under 0 dB
 
-test Hold sounds by itself
+test FSU sounds by itself
 set Blend 100
-set Hold On
+set FSU On
 run 1 seconds
 listen 3 seconds
 expect sound

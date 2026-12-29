@@ -27,8 +27,8 @@ public:
     // From the middle of Regen up the tail never fades. An hour, not infinity: release builds use fast maths.
     static constexpr double tailSeconds = 3600.0;
     static constexpr int latencySamples = rumination::Limiter::latencySamples;
-    // Hold is held, so a project never opens with it stuck down.
-    static constexpr std::array<const char*, 1> notSaved { param::hold.id };
+    // FSU (Wash.h calls it hold) is held, so a project never opens with it stuck down.
+    static constexpr std::array<const char*, 1> notSaved { param::fsu.id };
 
     // Each copy of the plugin has its own seed, so two in a project don't wander together.
     Capsule() : Capsule (rumination::freshSeed()) {}
@@ -48,7 +48,7 @@ public:
                  .mix = part (param::blend),
                  .style = choice (param::style),
                  .change = choice (param::change),
-                 .hold = get (param::hold) >= 0.5f };
+                 .hold = get (param::fsu) >= 0.5f };
     }
 
     void prepare (double rate, const Settings& settings)

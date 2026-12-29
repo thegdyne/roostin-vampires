@@ -80,7 +80,7 @@ TEST_CASE ("It is the library's reverb and limiter and nothing else, at any bloc
     }
 }
 
-TEST_CASE ("The bats hear the tail: none in silence, more as Regen goes up, and HOLD by itself", "[capsule]")
+TEST_CASE ("The bats hear the tail: none in silence, more as Regen goes up, and FSU by itself", "[capsule]")
 {
     const auto after = [] (const Settings& settings, bool sound) {
         Capsule capsule (3u);

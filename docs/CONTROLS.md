@@ -21,4 +21,4 @@ How the signal path works: [ARCHITECTURE.md](ARCHITECTURE.md). Default MIDI CCs:
 | Dense | `dense` | Knob | 0 to 100 % | 0 % |
 | Style | `style` | Steps | Limit, Distort, Shimmer | Limit |
 | Change | `change` | Steps | Blend, Glide, Jump | Glide |
-| Hold | `hold` | Switch | Off, On | Off |
+| FSU | `fsu` | Switch | Off, On | Off |

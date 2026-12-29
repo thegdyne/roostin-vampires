@@ -21,7 +21,7 @@ Not released yet.
 | Dense | Fully left, every echo lands on the beat of Size. Up, the same echoes move apart into a reverb | 26 |
 | LIM, DST, SHM | What the tail goes through: a clean limit, distortion, or a shimmer an octave up | 81 |
 | BND, LRP, JMP | When Size or Dense moves, the tail blends, glides (and bends in pitch) or jumps | 82 |
-| HOLD | While it is held: nothing new gets in and the tail builds. It makes a sound with nothing playing | 83 |
+| FSU | While it is held: nothing new gets in and the tail builds. It makes a sound with nothing playing | 83 |
 
 Drag a knob, with Shift for fine. Double-click puts it back. Right-click a control for MIDI learn.
 

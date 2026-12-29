@@ -13,6 +13,6 @@
     { "id": "dense", "name": "Dense", "kind": "continuous", "cc": 26 },
     { "id": "style", "name": "Style", "kind": "choice", "cc": 81, "options": ["Limit", "Distort", "Shimmer"], "values": "pedal" },
     { "id": "change", "name": "Change", "kind": "choice", "cc": 82, "options": ["Blend", "Glide", "Jump"], "values": "pedal" },
-    { "id": "hold", "name": "Hold", "kind": "toggle", "cc": 83, "reaction": "momentary" }
+    { "id": "fsu", "name": "FSU", "kind": "toggle", "cc": 83, "reaction": "momentary" }
   ]
 }

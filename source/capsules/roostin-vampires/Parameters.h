@@ -18,10 +18,10 @@ inline constexpr params::FloatParameter dense { "dense", "Dense", 0.0f, 100.0f, 
 inline constexpr params::SteppedParameter style { "style", "Style", { "Limit", "Distort", "Shimmer" }, 3, 0, 1 };
 inline constexpr params::SteppedParameter change { "change", "Change", { "Blend", "Glide", "Jump" }, 3, 1, 1 };
 
-inline constexpr params::BoolParameter hold { "hold", "Hold", false, 1 };
+inline constexpr params::BoolParameter fsu { "fsu", "FSU", false, 1 };
 
 // Host parameter order: floats, then stepped, then bools.
 inline constexpr std::array floats { &blend, &regen, &tone, &speed, &size, &index, &dense };
 inline constexpr std::array stepped { &style, &change };
-inline constexpr std::array bools { &hold };
+inline constexpr std::array bools { &fsu };
 }
